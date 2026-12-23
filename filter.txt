@@ -1,5 +1,5 @@
 ! Title: My Private Filter
-! Version: 2026.11.02.00
+! Version: 2026.11.02.01
 ! Expires: 1 days (update frequency)
 !
 ! ! https://github.com/my-private-filter/filter
@@ -69,6 +69,7 @@ namu.wiki##.AbgCb7ie, .BC5H71sX
 @@||etax.seoul.go.kr^$document
 @@||wetax.go.kr^$document
 @@||gov.kr^$document
+@@||plus.gov.kr^$document
 @@||g2b.go.kr^$document
 @@||iros.go.kr^$document
 @@||efamily.scourt.go.kr^$document
@@ -81,9 +82,11 @@ namu.wiki##.AbgCb7ie, .BC5H71sX
 @@||g4k.go.kr^$document
 @@||nip.kdca.go.kr^$document
 @@||ncvr2.kdca.go.kr^$document
+@@||kdca.go.kr^$document
 @@||kras.go.kr^$document
 @@||ilovegohyang.go.kr^$document
 @@||service.epost.go.kr^$document
+@@||epost.go.kr^$document
 @@||privacy.go.kr^$document
 @@||msafer.or.kr^$document
 @@||e-revenuestamp.or.kr^$document
@@ -106,13 +109,16 @@ namu.wiki##.AbgCb7ie, .BC5H71sX
 @@||evernote.com^$document
 @@||maru.net^$document
 @@||webcm30.webcm.co.kr^$document
+@@||webcm.co.kr^$document
 @@||v3.ngocms.co.kr^$document
 @@||ngocms.co.kr^$document
 @@||nongyeon.org^$document
+@@||nongjung.net^$document
 !
 ! Personal
 @@||novelpia.com^$document
 @@||shop.tworld.co.kr^$document
+@@||uplusmvno.com^$document
 !
 
 ! Exception : WeMakePrice & Others
