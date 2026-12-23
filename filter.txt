@@ -1,5 +1,5 @@
 ! Title: My Private Filter
-! Version: 2026.11.02.01
+! Version: 2026.11.02.02
 ! Expires: 1 days (update frequency)
 !
 ! ! https://github.com/my-private-filter/filter
@@ -112,6 +112,7 @@ namu.wiki##.AbgCb7ie, .BC5H71sX
 @@||webcm.co.kr^$document
 @@||v3.ngocms.co.kr^$document
 @@||ngocms.co.kr^$document
+@@||ihappynanum.com^$document
 @@||nongyeon.org^$document
 @@||nongjung.net^$document
 !
